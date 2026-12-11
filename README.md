@@ -18,6 +18,7 @@ and projects in my courses.
 * `rust-rsa/`: Checkers for Rust `rsa` homework.
 * `rust-rule110`: Checkers for Rust `rule-110` homework.
 * `rust-bbow`: Checkers for Rust `bbow` homework.
+* `rust-chomp/`: Library tests and gameplay review for Chomp.
 * `sound-clip/`: Checkers for Sound `clip` homework.
 * `grade-rust.py`: General sanity checker for Rust crates.
 * `fixcaps.py`: Clean up MS-DOS type pathname capitalization
